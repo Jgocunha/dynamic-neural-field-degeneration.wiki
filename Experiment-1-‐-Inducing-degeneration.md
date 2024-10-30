@@ -44,13 +44,13 @@ Additionally, you will find a ```analysis-files``` folder with some .R scripts u
 
 <table>
   <tr>
-    <td><img src="https://github.com/Jgocunha/dynamic-neural-field-degeneration/blob/inducing-degeneration/dynamic-neural-field-degeneration/data/results/analysis-files/plots/max-abs-dev-N-trials/10/deactivate%20post-synaptic%20neurons.gif" width="200" /></td>
-    <td><img src="https://github.com/Jgocunha/dynamic-neural-field-degeneration/blob/inducing-degeneration/dynamic-neural-field-degeneration/data/results/analysis-files/plots/max-abs-dev-N-trials/10/deactivate%20pre-synaptic%20neurons.gif" width="200" /></td>
-    <td><img src="https://github.com/Jgocunha/dynamic-neural-field-degeneration/blob/inducing-degeneration/dynamic-neural-field-degeneration/data/results/analysis-files/plots/max-abs-dev-N-trials/10/deactivate%20weights.gif" width="200" /></td>
+    <td><img src="https://github.com/Jgocunha/dynamic-neural-field-degeneration/blob/inducing-degeneration/dynamic-neural-field-degeneration/data/results/analysis-files/plots/max-abs-dev-N-trials/10/deactivate%20post-synaptic%20neurons.gif" width="600" /></td>
+    <td><img src="https://github.com/Jgocunha/dynamic-neural-field-degeneration/blob/inducing-degeneration/dynamic-neural-field-degeneration/data/results/analysis-files/plots/max-abs-dev-N-trials/10/deactivate%20pre-synaptic%20neurons.gif" width="600" /></td>
+    <td><img src="https://github.com/Jgocunha/dynamic-neural-field-degeneration/blob/inducing-degeneration/dynamic-neural-field-degeneration/data/results/analysis-files/plots/max-abs-dev-N-trials/10/deactivate%20weights.gif" width="600" /></td>
   </tr>
   <tr>
-    <td><img src="https://github.com/Jgocunha/dynamic-neural-field-degeneration/blob/inducing-degeneration/dynamic-neural-field-degeneration/data/results/analysis-files/plots/max-abs-dev-N-trials/10/randomize%20weights.gif" width="200" /></td>
-    <td><img src="https://github.com/Jgocunha/dynamic-neural-field-degeneration/blob/inducing-degeneration/dynamic-neural-field-degeneration/data/results/analysis-files/plots/max-abs-dev-N-trials/10/reduce%200.005%20weights.gif" width="200" /></td>
-    <td><img src="https://github.com/Jgocunha/dynamic-neural-field-degeneration/blob/inducing-degeneration/dynamic-neural-field-degeneration/data/results/analysis-files/plots/max-abs-dev-N-trials/10/reduce%200.005%20weights.gif" width="200" /></td>
+    <td><img src="https://github.com/Jgocunha/dynamic-neural-field-degeneration/blob/inducing-degeneration/dynamic-neural-field-degeneration/data/results/analysis-files/plots/max-abs-dev-N-trials/10/randomize%20weights.gif" width="600" /></td>
+    <td><img src="https://github.com/Jgocunha/dynamic-neural-field-degeneration/blob/inducing-degeneration/dynamic-neural-field-degeneration/data/results/analysis-files/plots/max-abs-dev-N-trials/10/reduce%200.005%20weights.gif" width="600" /></td>
+    <td><img src="https://github.com/Jgocunha/dynamic-neural-field-degeneration/blob/inducing-degeneration/dynamic-neural-field-degeneration/data/results/analysis-files/plots/max-abs-dev-N-trials/10/reduce%200.005%20weights.gif" width="600" /></td>
   </tr>
 </table>
