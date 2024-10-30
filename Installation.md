@@ -2,7 +2,7 @@
 
 Each dependency has its own install instructions in the provided links. I recommend checking those out - some dependencies might not have been listed here.
 
-## vcpkg [vpkg](https://vcpkg.io/en/)
+## vcpkg [vcpkg](https://vcpkg.io/en/)
 
 1. Install vcpkg.
 2. Ensure you have defined the ```VCPKG_ROOT``` directory environment variable.
@@ -25,7 +25,7 @@ Each dependency has its own install instructions in the provided links. I recomm
 2. Open ```dynamic-neural-field-composer``` folder and run ```build.bat```.
 3. Afterward run ```install.bat```. 
 
-## dynamic-neural-field-degeneration
+# The actual project
 
 1. ```git clone https://github.com/Jgocunha/dynamic-neural-field-degeneration.git```.
 2. ```git checkout inducing-degeneration``` or ```git checkout recovering-from-degeneration``` or ```git checkout coppeliasim-integration```.
