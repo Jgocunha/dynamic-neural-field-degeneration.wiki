@@ -41,3 +41,16 @@ You will only need to build the project once, afterwards if you want to change t
 At ```dynamic-neural-field-degeneration\dynamic-neural-field-degeneration\data\results``` you will find ```.txt``` files with the evolution of the output field centroid as degeneration occurs for each position and degenerative condition.
 
 Additionally, you will find a ```analysis-files``` folder with some .R scripts used to generate some plots (```plots``` folder) and some statistical analysis (```analysis``` folder).
+
+<table>
+  <tr>
+    <td><img src="https://github.com/Jgocunha/dynamic-neural-field-degeneration/blob/inducing-degeneration/dynamic-neural-field-degeneration/data/results/analysis-files/plots/max-abs-dev-N-trials/10/deactivate%20post-synaptic%20neurons.gif" width="200" /></td>
+    <td><img src="/path-to-your-repo/gifs/gif2.gif" width="200" /></td>
+    <td><img src="/path-to-your-repo/gifs/gif3.gif" width="200" /></td>
+  </tr>
+  <tr>
+    <td><img src="/path-to-your-repo/gifs/gif4.gif" width="200" /></td>
+    <td><img src="/path-to-your-repo/gifs/gif5.gif" width="200" /></td>
+    <td><img src="/path-to-your-repo/gifs/gif6.gif" width="200" /></td>
+  </tr>
+</table>
