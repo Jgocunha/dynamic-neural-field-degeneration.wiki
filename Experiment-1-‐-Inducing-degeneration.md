@@ -37,3 +37,9 @@ You will only need to build the project once, afterwards if you want to change t
   }
 }
 ```
+
+# Where to look for generated data
+
+At ```dynamic-neural-field-degeneration\dynamic-neural-field-degeneration\data\results``` you will find ```.txt``` files with the evolution of the output field centroid as degeneration occurs for each position and degenerative condition.
+
+Additionally, you will find a ```analysis-files``` folder with some .R scripts used to generate some plots (```plots``` folder) and some statistical analysis (```analysis``` folder).
