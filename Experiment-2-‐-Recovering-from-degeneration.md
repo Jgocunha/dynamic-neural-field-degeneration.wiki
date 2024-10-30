@@ -53,3 +53,11 @@ You will only need to build the project once, afterwards if you want to change t
 At ```dynamic-neural-field-degeneration\dynamic-neural-field-degeneration\data\results``` you will find ```.txt``` files with the amount of relearning cycles needed to recover lost behaviour as degeneration increases for each condition.
 
 Additionally, you will find a ```analysis-files``` folder with some .R scripts used to generate some plots (```plots``` folder) and some statistical analysis (```analysis``` folder).
+
+<table>
+  <tr>
+    <td><img src="https://github.com/Jgocunha/dynamic-neural-field-degeneration/blob/recovering-from-degeneration/dynamic-neural-field-degeneration/data/analysis-files/plots/deactivate%20post-synaptic%20neurons%20Only-degenerated-cases%20Epochs-1%20MaxCycles-50%20Update-all-weights-0.svg" width="150" /></td>
+    <td><img src="https://github.com/Jgocunha/dynamic-neural-field-degeneration/blob/recovering-from-degeneration/dynamic-neural-field-degeneration/data/analysis-files/plots/deactivate%20pre-synaptic%20neurons%20Only-degenerated-cases%20Epochs-1%20MaxCycles-200%20Update-all-weights-1.svg" width="150" /></td>
+    <td><img src="https://github.com/Jgocunha/dynamic-neural-field-degeneration/blob/recovering-from-degeneration/dynamic-neural-field-degeneration/data/analysis-files/plots/deactivate%20weights%20Only-degenerated-cases%20Epochs-1%20MaxCycles-200%20Update-all-weights-0.svg" width="150" /></td>
+  </tr>
+</table>
