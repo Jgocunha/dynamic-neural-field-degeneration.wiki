@@ -1,5 +1,3 @@
-# What does this experiment consist of?
-
 # How to run?
 
 ## Building
