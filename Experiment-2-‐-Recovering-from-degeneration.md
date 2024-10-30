@@ -56,8 +56,8 @@ Additionally, you will find a ```analysis-files``` folder with some .R scripts u
 
 <table>
   <tr>
-    <td><img src="https://github.com/Jgocunha/dynamic-neural-field-degeneration/blob/recovering-from-degeneration/dynamic-neural-field-degeneration/data/analysis-files/plots/deactivate%20post-synaptic%20neurons%20Only-degenerated-cases%20Epochs-1%20MaxCycles-50%20Update-all-weights-0.svg" width="200" /></td>
-    <td><img src="https://github.com/Jgocunha/dynamic-neural-field-degeneration/blob/recovering-from-degeneration/dynamic-neural-field-degeneration/data/analysis-files/plots/deactivate%20pre-synaptic%20neurons%20Only-degenerated-cases%20Epochs-1%20MaxCycles-200%20Update-all-weights-1.svg" width="200" /></td>
-    <td><img src="https://github.com/Jgocunha/dynamic-neural-field-degeneration/blob/recovering-from-degeneration/dynamic-neural-field-degeneration/data/analysis-files/plots/deactivate%20weights%20Only-degenerated-cases%20Epochs-1%20MaxCycles-200%20Update-all-weights-0.svg" width="200" /></td>
+    <td><img src="https://github.com/Jgocunha/dynamic-neural-field-degeneration/blob/recovering-from-degeneration/dynamic-neural-field-degeneration/data/analysis-files/plots/deactivate%20post-synaptic%20neurons%20Only-degenerated-cases%20Epochs-1%20MaxCycles-50%20Update-all-weights-0.svg" width="800" /></td>
+    <td><img src="https://github.com/Jgocunha/dynamic-neural-field-degeneration/blob/recovering-from-degeneration/dynamic-neural-field-degeneration/data/analysis-files/plots/deactivate%20pre-synaptic%20neurons%20Only-degenerated-cases%20Epochs-1%20MaxCycles-200%20Update-all-weights-1.svg" width="800" /></td>
+    <td><img src="https://github.com/Jgocunha/dynamic-neural-field-degeneration/blob/recovering-from-degeneration/dynamic-neural-field-degeneration/data/analysis-files/plots/deactivate%20weights%20Only-degenerated-cases%20Epochs-1%20MaxCycles-200%20Update-all-weights-0.svg" width="800" /></td>
   </tr>
 </table>
