@@ -22,6 +22,7 @@ Each dependency has its own install instructions in the provided links. I recomm
 ## Dynamic Neural Field Composer [dynamic-neural-field-composer](https://github.com/Jgocunha/dynamic-neural-field-composer)
 
 1. ```git clone https://github.com/Jgocunha/dynamic-neural-field-composer.git```.
+1. **Important** ```git checkout degeneration-stable-version```.
 2. Open ```dynamic-neural-field-composer``` folder and run ```build.bat```.
 3. Afterward run ```install.bat```. 
 
