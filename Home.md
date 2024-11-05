@@ -2,6 +2,7 @@
 ![Alt text](https://res.cloudinary.com/doyaoy7aj/image/upload/v1730798144/dnf-deg-logo.png)
 
 Welcome to the dynamic-neural-field-degeneration wiki!
+
 Here, you will find instructions on how to replicate the experiments!
 
 # Video explanation
