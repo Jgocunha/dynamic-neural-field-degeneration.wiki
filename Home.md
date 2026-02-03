@@ -3,8 +3,8 @@
 
 Welcome to the dynamic-neural-field-degeneration wiki!
 
-Here, you will find instructions on how to replicate the experiments!
+Here you will find instructions for replicating the experiments!
 
 # Video explanation
 
-[![Watch the video](https://img.youtube.com/vi/6CF-IQSPU_0/maxresdefault.jpg)](https://youtu.be/6CF-IQSPU_0)
+[![Watch the video](https://img.youtube.com/vi/SsyoWnwk_bQ/maxresdefault.jpg)](https://youtu.be/SsyoWnwk_bQ)
